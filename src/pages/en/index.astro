@@ -1,0 +1,11 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import HomeSections from "@/components/HomeSections.astro";
+import { getLangFromUrl, useTranslations } from "@/i18n/ui";
+
+const t = useTranslations(getLangFromUrl(Astro.url));
+---
+
+<Layout title={t("meta.title")} description={t("meta.description")}>
+  <HomeSections />
+</Layout>
