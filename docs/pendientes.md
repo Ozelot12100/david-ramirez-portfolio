@@ -24,20 +24,7 @@ tarjetas existentes) con opiniones de clientes reales.
 - **Complemento externo:** pedir a esos mismos clientes una **recomendación en LinkedIn**
   (verificable, ligada a su identidad real). Ver plantilla al final.
 
-### 2. Enlazar LinkedIn en el Hero
-
-**El contenido ya está redactado** (titular, "Acerca de", experiencia, aptitudes y banner
-1584×396, en ES y EN) — ver "Activos de marca" abajo. Falta que David lo pegue en LinkedIn
-y pase la URL del perfil.
-
-- **Cuando haya URL:** `Hero.astro` hoy solo tiene Mail y GitHub. El componente
-  `src/components/icons/LinkedIn.astro` ya existe (solo se usa en el catálogo
-  `components.astro` con un placeholder `midudev`). Importar el icono en `Hero.astro` y
-  añadir un `<SocialPill href="https://linkedin.com/in/…">`, patrón idéntico al de GitHub.
-- **Nota:** la edición de LinkedIn **no se puede automatizar** (sus términos prohíben el
-  acceso automatizado y arriesgan la cuenta). El trabajo es de redacción; David copia y pega.
-
-### 3. Cambiar el correo de contacto al del dominio
+### 2. Cambiar el correo de contacto al del dominio
 
 Cuando `david@davidramirez.com.mx` esté activo (Cloudflare Email Routing → reenvío al Gmail),
 sustituir `garrapatin12100@gmail.com` en los **4 sitios** donde aparece:
@@ -121,6 +108,11 @@ El brief, las especificaciones de imprenta y la bitácora de sus reportes están
 
 ## Hecho reciente
 
+- ✅ **LinkedIn completado y enlazado en el Hero** (nov 2026): perfil público publicado en
+  `https://www.linkedin.com/in/davidramirez-dev/` en español e inglés (titular con Kotlin,
+  Acerca de, experiencia desde 2022 + RP Media House, educación en el ITSPP, 6 proyectos, 20
+  aptitudes, idiomas y destacados), y `<SocialPill>` añadido en `Hero.astro`. Queda pendiente
+  únicamente subir la nueva foto de perfil y diseñar un banner específico para LinkedIn.
 - ✅ **RP Media House en el portafolio** (oct 2026): entrada en Experiencia y tarjeta del
   marcador en vivo, con el visto bueno de Elvis Gastelum (socio y coautor). Se presenta como
   trabajo técnico; a propósito **no** se muestran precios, cifras de seguidores ni La Zona FC
