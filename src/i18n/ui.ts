@@ -11,7 +11,7 @@ export const ui = {
     "meta.title":
       "Portafolio de David A. Ramírez - Desarrollador de Software Full Stack & Freelancer",
     "meta.description":
-      "Portafolio de David Alberto Ramírez Vargas. Desarrollador de Software Full Stack especializado en Flutter, Python, Inteligencia Artificial y soluciones web a medida.",
+      "Portafolio de David Alberto Ramírez Vargas. Desarrollador de Software Full Stack especializado en Kotlin, Flutter, Python, Inteligencia Artificial y soluciones web a medida.",
 
     "nav.experience": "Experiencia",
     "nav.projects": "Proyectos",
@@ -35,9 +35,9 @@ export const ui = {
     "about.p1":
       "Soy David, desarrollador de software full stack. Lo que me distingue: <strong>construyo productos completos de principio a fin</strong>, yo solo. Diseño la base de datos, levanto el backend, desarrollo la app móvil o de escritorio y la entrego empaquetada y desplegada, sin depender de un equipo para llevar una idea a producción.",
     "about.p2":
-      "Mi trabajo va de lo complejo a lo comercial: un <strong>sistema de asistencia con reconocimiento facial (IA)</strong> en producción, plataformas <strong>SaaS multi-tenant</strong> en tiempo real y sitios web que convierten. Elijo la herramienta correcta para cada reto (<strong>Flutter, TypeScript, Python/FastAPI, C#</strong>), en frontend, backend, bases de datos o IA.",
+      "Mi trabajo va de lo complejo a lo comercial: un <strong>sistema de asistencia con reconocimiento facial (IA)</strong> en producción, plataformas <strong>SaaS multi-tenant</strong> en tiempo real y sitios web que convierten. Elijo la herramienta correcta para cada reto (<strong>Kotlin, Flutter, TypeScript, Python/FastAPI, C#</strong>), en frontend, móvil, backend, bases de datos o IA.",
     "about.p3":
-      "Trabajo como freelancer para negocios en <strong>Puerto Peñasco y Estados Unidos</strong> —bilingüe y en el mismo huso horario que EE. UU.— mientras estudio <strong>Ingeniería en Sistemas Computacionales</strong>. Me mueve resolver problemas reales de negocio con software bien construido: rápido, mantenible y que de verdad se use.",
+      "Trabajo como freelancer desde 2022 para negocios en <strong>Puerto Peñasco y Estados Unidos</strong> —en el mismo huso horario que EE. UU.— mientras estudio <strong>Ingeniería en Sistemas Computacionales</strong>. Me mueve resolver problemas reales de negocio con software bien construido: rápido, mantenible y que de verdad se use.",
 
     "footer.about": "Sobre mí",
     "footer.contact": "Contacto",
@@ -53,7 +53,7 @@ export const ui = {
     "meta.title":
       "David A. Ramírez — Full Stack Software Developer & Freelancer",
     "meta.description":
-      "Portfolio of David Alberto Ramírez Vargas. Full Stack Software Developer specialized in Flutter, Python, Artificial Intelligence and custom web solutions.",
+      "Portfolio of David Alberto Ramírez Vargas. Full Stack Software Developer specialized in Kotlin, Flutter, Python, Artificial Intelligence and custom web solutions.",
 
     "nav.experience": "Experience",
     "nav.projects": "Projects",
@@ -77,9 +77,9 @@ export const ui = {
     "about.p1":
       "I'm David, a full stack software developer. What sets me apart: <strong>I build complete products end to end</strong>, on my own. I design the database, stand up the backend, build the mobile or desktop app, and ship it packaged and deployed — no team needed to take an idea to production.",
     "about.p2":
-      "My work ranges from the complex to the commercial: a <strong>facial-recognition (AI) attendance system</strong> running in production, real-time <strong>multi-tenant SaaS</strong> platforms, and websites that convert. I pick the right tool for each challenge (<strong>Flutter, TypeScript, Python/FastAPI, C#</strong>) — across frontend, backend, databases, and AI.",
+      "My work ranges from the complex to the commercial: a <strong>facial-recognition (AI) attendance system</strong> running in production, real-time <strong>multi-tenant SaaS</strong> platforms, and websites that convert. I pick the right tool for each challenge (<strong>Kotlin, Flutter, TypeScript, Python/FastAPI, C#</strong>) — across frontend, mobile, backend, databases, and AI.",
     "about.p3":
-      "I work as a freelancer for businesses in <strong>Puerto Peñasco and the United States</strong> — bilingual, and in the same time zone as the U.S. — while studying <strong>Computer Systems Engineering</strong>. I'm driven by solving real business problems with well-built software: fast, maintainable, and actually used.",
+      "I've worked as a freelancer since 2022 for businesses in <strong>Puerto Peñasco and the United States</strong> — operating in U.S. time zones — while studying <strong>Computer Systems Engineering</strong>. I'm driven by solving real business problems with well-built software: fast, maintainable, and actually used.",
 
     "footer.about": "About",
     "footer.contact": "Contact",
