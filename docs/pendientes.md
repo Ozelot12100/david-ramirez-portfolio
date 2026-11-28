@@ -111,9 +111,8 @@ El brief, las especificaciones de imprenta y la bitácora de sus reportes están
 - ✅ **LinkedIn completado y enlazado en el Hero** (nov 2026): perfil público publicado en
   `https://www.linkedin.com/in/davidramirez-dev/` en español e inglés (titular con Kotlin,
   Acerca de, experiencia desde 2022 + RP Media House, educación en el ITSPP, 6 proyectos, 20
-  aptitudes, idiomas, destacados y nueva foto insignia de perfil actualizada también en el
-  portafolio), y `<SocialPill>` añadido en `Hero.astro`. Queda pendiente diseñar el banner
-  `1584×396` específico para LinkedIn.
+  aptitudes, idiomas, destacados, nueva foto insignia de perfil y banner `1584×396` a medida), y
+  `<SocialPill>` añadido en `Hero.astro`.
 - ✅ **RP Media House en el portafolio** (oct 2026): entrada en Experiencia y tarjeta del
   marcador en vivo, con el visto bueno de Elvis Gastelum (socio y coautor). Se presenta como
   trabajo técnico; a propósito **no** se muestran precios, cifras de seguidores ni La Zona FC
