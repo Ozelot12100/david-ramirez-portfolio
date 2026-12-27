@@ -26,7 +26,7 @@ export const ui = {
 
     "hero.badge": "Disponible para trabajar",
     "hero.pitch":
-      "<strong>Desarrollador de Software Full Stack.</strong> Llevo productos completos de la idea a producción yo solo: <strong>backend con IA</strong>, apps móviles y de escritorio, e instaladores listos para el cliente. He construido desde un sistema de <strong>reconocimiento facial</strong> hasta plataformas SaaS multi-tenant, para negocios en <strong>México y Estados Unidos</strong>.",
+      "<strong>Desarrollador de Software Full Stack.</strong> Llevo productos completos de la idea a producción yo solo: <strong>backend con IA</strong>, apps móviles y de escritorio, e instaladores listos para el cliente. He construido desde un sistema de <strong>reconocimiento facial</strong> hasta apps en tiempo real y sitios web, para negocios en <strong>México y Estados Unidos</strong>.",
     "hero.contact": "Contáctame",
 
     "project.viewLive": "Ver en vivo",
@@ -35,7 +35,7 @@ export const ui = {
     "about.p1":
       "Soy David, desarrollador de software full stack. Lo que me distingue: <strong>construyo productos completos de principio a fin</strong>, yo solo. Diseño la base de datos, levanto el backend, desarrollo la app móvil o de escritorio y la entrego empaquetada y desplegada, sin depender de un equipo para llevar una idea a producción.",
     "about.p2":
-      "Mi trabajo va de lo complejo a lo comercial: un <strong>sistema de asistencia con reconocimiento facial (IA)</strong> en producción, plataformas <strong>SaaS multi-tenant</strong> en tiempo real y sitios web que convierten. Elijo la herramienta correcta para cada reto (<strong>Kotlin, Flutter, TypeScript, Python/FastAPI, C#</strong>), en frontend, móvil, backend, bases de datos o IA.",
+      "Mi trabajo va de lo complejo a lo comercial: un <strong>sistema de asistencia con reconocimiento facial (IA)</strong> en producción, <strong>apps colaborativas</strong> en tiempo real y sitios web que convierten. Elijo la herramienta correcta para cada reto (<strong>Kotlin, Flutter, TypeScript, Python/FastAPI, C#</strong>), en frontend, móvil, backend, bases de datos o IA.",
     "about.p3":
       "Trabajo como freelancer desde 2022 para negocios en <strong>Puerto Peñasco y Estados Unidos</strong> —en el mismo huso horario que EE. UU.— mientras estudio <strong>Ingeniería en Sistemas Computacionales</strong>. Me mueve resolver problemas reales de negocio con software bien construido: rápido, mantenible y que de verdad se use.",
 
@@ -68,7 +68,7 @@ export const ui = {
 
     "hero.badge": "Available for work",
     "hero.pitch":
-      "<strong>Full Stack Software Developer.</strong> I take complete products from idea to production on my own: <strong>AI-powered backends</strong>, mobile and desktop apps, and client-ready installers. I've built everything from a <strong>facial-recognition</strong> system to multi-tenant SaaS platforms, for businesses across <strong>Mexico and the United States</strong>.",
+      "<strong>Full Stack Software Developer.</strong> I take complete products from idea to production on my own: <strong>AI-powered backends</strong>, mobile and desktop apps, and client-ready installers. I've built everything from a <strong>facial-recognition</strong> system to real-time apps and websites, for businesses across <strong>Mexico and the United States</strong>.",
     "hero.contact": "Contact me",
 
     "project.viewLive": "View live",
@@ -77,7 +77,7 @@ export const ui = {
     "about.p1":
       "I'm David, a full stack software developer. What sets me apart: <strong>I build complete products end to end</strong>, on my own. I design the database, stand up the backend, build the mobile or desktop app, and ship it packaged and deployed — no team needed to take an idea to production.",
     "about.p2":
-      "My work ranges from the complex to the commercial: a <strong>facial-recognition (AI) attendance system</strong> running in production, real-time <strong>multi-tenant SaaS</strong> platforms, and websites that convert. I pick the right tool for each challenge (<strong>Kotlin, Flutter, TypeScript, Python/FastAPI, C#</strong>) — across frontend, mobile, backend, databases, and AI.",
+      "My work ranges from the complex to the commercial: a <strong>facial-recognition (AI) attendance system</strong> running in production, real-time <strong>collaborative apps</strong>, and websites that convert. I pick the right tool for each challenge (<strong>Kotlin, Flutter, TypeScript, Python/FastAPI, C#</strong>) — across frontend, mobile, backend, databases, and AI.",
     "about.p3":
       "I've worked as a freelancer since 2022 for businesses in <strong>Puerto Peñasco and the United States</strong> — operating in U.S. time zones — while studying <strong>Computer Systems Engineering</strong>. I'm driven by solving real business problems with well-built software: fast, maintainable, and actually used.",
 
