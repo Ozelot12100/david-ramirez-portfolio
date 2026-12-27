@@ -46,7 +46,7 @@ No hay CMS ni archivos de datos. El sitio es **bilingüe (ES/EN)**, así que **t
 
 - `Hero.astro` — nombre, pitch (Full Stack + IA), email, enlaces sociales.
 - `Experience.astro` — array `EXPERIENCE`.
-- `Projects.astro` — objeto `TAGS` (tecnologías) y array `PROJECTS` (7 proyectos: Sistema Biométrico/IA, Palaliga, Hogarly, DropWear, Marcador de RP Media House, La Casa de Ramona, Estrella Brothers). Cada proyecto tiene `link` (demo en vivo, solo si es pública), `github` (vacío = repo privado de cliente), `image` y `alt`.
+- `Projects.astro` — objeto `TAGS` (tecnologías) y array `PROJECTS` (6 proyectos: Sistema Biométrico/IA, Hogarly, Marcador de RP Media House, Laboratorios ITSPP, Sitios web para negocios locales y DropWear). Cada proyecto tiene `link` (demo en vivo, solo si es pública), `links` opcional (un botón por sitio, para tarjetas que agrupan varios), `github` (vacío = repo privado de cliente), `image` y `alt`.
 - `Skills.astro` — array `SKILLS` (tecnologías agrupadas por categoría). Se muestra en la sección "Tecnologías" (`id="tecnologias"`).
 - `AboutMe.astro` — biografía (texto en el markup).
 - `Header.astro` / `Footer.astro` — navegación, email de contacto.
@@ -65,7 +65,7 @@ Imágenes en `public/` (servidas en la raíz): `david-ramirez.png` (perfil), `pr
 
 ## Notas y deuda técnica conocida
 
-- **Los repos de los proyectos mostrados son privados** (trabajos pagados por clientes). Por eso las entradas de `PROJECTS` tienen `github: ""` — el botón "Código" solo se renderiza si hay URL. No volver a enlazar esos repos salvo que se hagan públicos o haya permiso del cliente. Las demos en vivo (`link`) sí son públicas y verificadas (Palaliga, Hogarly, La Casa de Ramona, Estrella Brothers).
+- **Los repos de los proyectos mostrados son privados** (trabajos pagados por clientes). Por eso las entradas de `PROJECTS` tienen `github: ""` — el botón "Código" solo se renderiza si hay URL. No volver a enlazar esos repos salvo que se hagan públicos o haya permiso del cliente. Las demos en vivo (`link`) sí son públicas y verificadas (Hogarly, Laboratorios ITSPP y los sitios de clientes).
 - Imágenes de proyectos en `public/projects/*.webp` (optimizadas con sharp vía `scripts/optimizar-imagenes.mjs`). Todas son captura real de la UI o foto (DropWear: panel "Resumen Ejecutivo" del rediseño; Hogarly: landing en vivo; Rocky Sushi: panel admin). Si se añade un proyecto nuevo, convertir la imagen a WebP igual; no subir PNG de 1-2 MB.
 - El sitemap excluye `/components` (catálogo interno) vía `filter` en `astro.config.mjs`, y `robots.txt` lo tiene en `Disallow`. La página 404 la excluye la integración automáticamente.
 - **Analytics activo:** Vercel Web Analytics está instalado (`@vercel/analytics`, `<Analytics />` en `Layout.astro`) y habilitado en el dashboard del proyecto; recoge visitas y los UTM de los footers de los sitios de cliente.

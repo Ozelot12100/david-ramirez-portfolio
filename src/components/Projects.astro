@@ -77,16 +77,31 @@ const TAGS = {
 };
 // Trabajos para clientes reales: los repos son privados, así que `github` queda
 // vacío (el botón "Código" solo se muestra si hay URL). `link` apunta a la demo
-// pública en vivo cuando existe.
-const PROJECTS = [
+// pública en vivo cuando existe. `links` es para tarjetas que agrupan varios
+// sitios: muestra un botón por sitio con su nombre.
+type Text = { es: string; en: string };
+type Project = {
+  title: Text;
+  description: Text;
+  link: string;
+  links?: { label: string; href: string }[];
+  github: string;
+  image: string;
+  width: number;
+  height: number;
+  alt: Text;
+  tags: (typeof TAGS)[keyof typeof TAGS][];
+};
+
+const PROJECTS: Project[] = [
   {
     title: {
       es: "Sistema Biométrico de Asistencia (IA facial)",
       en: "Biometric Attendance System (Facial AI)",
     },
     description: {
-      es: "Solución completa de control de asistencia con reconocimiento facial para Rocky Sushi, diseñada como producto de marca blanca. Backend en Python/FastAPI con reconocimiento facial (dlib, embeddings de 128 dimensiones), app Flutter (kiosco + panel admin) para Android y Windows, motor de nómina y turnos, e instalador para Windows.",
-      en: "Complete facial-recognition attendance solution for Rocky Sushi, designed as a white-label product. Python/FastAPI backend with facial recognition (dlib, 128-dimension embeddings), a Flutter app (kiosk + admin panel) for Android and Windows, a payroll and shifts engine, and a Windows installer.",
+      es: "Solución completa de control de asistencia con reconocimiento facial para Rocky Sushi, diseñada como producto de marca blanca. Backend en Python/FastAPI con reconocimiento facial (dlib, embeddings de 128 dimensiones), app Flutter (kiosco + panel admin) para Android y Windows, lector de huella ZK9500 integrado en C#, motor de nómina y turnos, e instalador para Windows. Para el mismo cliente hice su menú digital con pedidos por WhatsApp.",
+      en: "Complete facial-recognition attendance solution for Rocky Sushi, designed as a white-label product. Python/FastAPI backend with facial recognition (dlib, 128-dimension embeddings), a Flutter app (kiosk + admin panel) for Android and Windows, a ZK9500 fingerprint reader integrated in C#, a payroll and shifts engine, and a Windows installer. I also built the restaurant's digital menu with WhatsApp ordering.",
     },
     link: "",
     github: "",
@@ -101,32 +116,12 @@ const PROJECTS = [
   },
   {
     title: {
-      es: "Palaliga — Gestión de Ligas de Pádel",
-      en: "Palaliga — Padel League Management",
-    },
-    description: {
-      es: "Plataforma multi-tenant (marca blanca) para crear y administrar ligas de pádel: generación automática de calendario round-robin, tabla de clasificación en tiempo real y cuadros de playoffs. Aislamiento por organización con Row-Level Security y actualizaciones en vivo.",
-      en: "Multi-tenant (white-label) platform to create and manage padel leagues: automatic round-robin schedule generation, real-time standings, and playoff brackets. Per-organization isolation with Row-Level Security and live updates.",
-    },
-    link: "",
-    github: "",
-    image: "/projects/Palaliga.webp",
-    width: 1200,
-    height: 884,
-    alt: {
-      es: "Interfaz de Palaliga mostrando la gestión de una liga de pádel",
-      en: "Palaliga interface showing padel league management",
-    },
-    tags: [TAGS.FLUTTER, TAGS.SUPABASE],
-  },
-  {
-    title: {
       es: "Hogarly — Organización del hogar en familia",
       en: "Hogarly — Family Home Organization",
     },
     description: {
-      es: "PWA colaborativa para organizar el hogar: tareas con recompensas por puntos, lista de compras en vivo, comidas, calendario y notificaciones push. Construida con Next.js y Supabase, con monitorización de errores (Sentry) y pruebas end-to-end.",
-      en: "Collaborative PWA to organize the household: point-based chore rewards, live shopping list, meals, calendar, and push notifications. Built with Next.js and Supabase, with error monitoring (Sentry) and end-to-end tests.",
+      es: "PWA colaborativa para organizar el hogar: tareas con recompensas por puntos, lista de compras en vivo, comidas, encuestas, tablero de avisos, calendario y notificaciones push. Construida con Next.js y Supabase, con monitorización de errores (Sentry) y pruebas end-to-end.",
+      en: "Collaborative PWA to organize the household: point-based chore rewards, live shopping list, meals, polls, a bulletin board, calendar, and push notifications. Built with Next.js and Supabase, with error monitoring (Sentry) and end-to-end tests.",
     },
     link: "https://app.hogarly.app",
     github: "",
@@ -138,26 +133,6 @@ const PROJECTS = [
       en: "Hogarly app for organizing household chores and shopping as a family",
     },
     tags: [TAGS.NEXT, TAGS.TYPESCRIPT, TAGS.SUPABASE, TAGS.TAILWIND],
-  },
-  {
-    title: {
-      es: "DropWear — Punto de Venta e Inventario",
-      en: "DropWear — Point of Sale & Inventory",
-    },
-    description: {
-      es: "Sistema POS y de gestión de inventario en tiempo real para una tienda de ropa, con control de acceso por roles (socio, vendedor, administrador). Inventario sincronizado en vivo entre dispositivos mediante Supabase Realtime.",
-      en: "Real-time POS and inventory management system for a clothing store, with role-based access control (partner, seller, admin). Inventory synced live across devices via Supabase Realtime.",
-    },
-    link: "",
-    github: "",
-    image: "/projects/DropWear.webp",
-    width: 1200,
-    height: 540,
-    alt: {
-      es: "Panel ejecutivo de DropWear con métricas de ventas e inventario en tiempo real",
-      en: "DropWear executive dashboard with real-time sales and inventory metrics",
-    },
-    tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.SUPABASE, TAGS.TAILWIND],
   },
   {
     title: {
@@ -181,50 +156,78 @@ const PROJECTS = [
   },
   {
     title: {
-      es: "La Casa de Ramona — Web",
-      en: "La Casa de Ramona — Website",
+      es: "Laboratorios ITSPP — Control de asistencias",
+      en: "ITSPP Labs — Attendance Tracking",
     },
     description: {
-      es: "Sitio web bilingüe de renta vacacional de lujo en Puerto Peñasco. Optimizado para SEO, velocidad de carga y conversión de reservas, con formulario de contacto y reservación directa por WhatsApp.",
-      en: "Bilingual website for a luxury vacation rental in Puerto Peñasco. Optimized for SEO, load speed, and booking conversion, with a contact form and direct booking via WhatsApp.",
+      es: "Sistema web para registrar entradas y asistencias a los laboratorios del Instituto Tecnológico Superior de Puerto Peñasco (ITSPP). Se elige el laboratorio, se ve si hay clase en curso y el personal tiene su propio acceso. En uso en la institución.",
+      en: "Web system to log entries and attendance at the labs of the Instituto Tecnológico Superior de Puerto Peñasco (ITSPP). Users pick a lab, see whether a class is in session, and staff have their own sign-in. In use at the institute.",
     },
-    link: "https://www.lacasaderamona.com",
+    link: "https://laboratorios.soycorrecaminos.xyz",
     github: "",
-    image: "/projects/Lacasaderamona.webp",
+    image: "/projects/LaboratoriosITSPP.webp",
     width: 1200,
     height: 675,
     alt: {
-      es: "Sitio web de la renta vacacional de lujo La Casa de Ramona",
-      en: "Website of the luxury vacation rental La Casa de Ramona",
+      es: "Pantalla de inicio del control de asistencias de los laboratorios del ITSPP",
+      en: "Home screen of the ITSPP labs attendance system",
     },
-    tags: [TAGS.ASTRO, TAGS.REACT, TAGS.TAILWIND],
+    tags: [],
   },
   {
     title: {
-      es: "Estrella Brothers Carpentry — Web",
-      en: "Estrella Brothers Carpentry — Website",
+      es: "Sitios web para negocios locales",
+      en: "Websites for Local Businesses",
     },
     description: {
-      es: "Sitio de portafolio bilingüe para una carpintería en Phoenix, Arizona. Galería de proyectos con comparador antes/después, contenido tipado (Content Collections + Zod), optimización de imágenes y SEO local con datos estructurados.",
-      en: "Bilingual portfolio site for a carpentry business in Phoenix, Arizona. Project gallery with before/after slider, typed content (Content Collections + Zod), image optimization, and local SEO with structured data.",
+      es: "Sitios y menús digitales para negocios de Puerto Peñasco y Phoenix, Arizona: una renta vacacional, dos carpinterías, una cafetería y dos restaurantes. Bilingües cuando el negocio lo necesita, con SEO local y contacto, reservas o pedidos por WhatsApp.",
+      en: "Websites and digital menus for businesses in Puerto Peñasco and Phoenix, Arizona: a vacation rental, two carpentry shops, a café and two restaurants. Bilingual where the business needs it, with local SEO and contact, bookings or orders via WhatsApp.",
     },
-    link: "https://www.estrellabrotherscarpentry.com",
+    link: "",
+    links: [
+      { label: "La Casa de Ramona", href: "https://www.lacasaderamona.com" },
+      { label: "Estrella Brothers Carpentry", href: "https://www.estrellabrotherscarpentry.com" },
+      { label: "Carpintería Adriana's", href: "https://carpinteriadrianas.com" },
+      { label: "Keka Cafe", href: "https://kekacafe.com" },
+      { label: "Rosy's Restaurant", href: "https://rosysrestaurant.com" },
+      { label: "MURRIS Seafood & Grill", href: "https://murris.mx" },
+    ],
     github: "",
-    image: "/projects/EstrellaBrothers.webp",
+    image: "/projects/SitiosClientes.webp",
     width: 1200,
     height: 675,
     alt: {
-      es: "Trabajo de carpintería de Estrella Brothers: construcción de un patio techado",
-      en: "Estrella Brothers carpentry work: building a covered patio",
+      es: "Sitio de La Casa de Ramona junto a un trabajo de Estrella Brothers Carpentry",
+      en: "La Casa de Ramona's website next to a project by Estrella Brothers Carpentry",
     },
-    tags: [TAGS.ASTRO, TAGS.TYPESCRIPT, TAGS.TAILWIND],
+    tags: [TAGS.ASTRO, TAGS.REACT, TAGS.TYPESCRIPT, TAGS.TAILWIND],
+  },
+  {
+    title: {
+      es: "DropWear — Punto de Venta e Inventario",
+      en: "DropWear — Point of Sale & Inventory",
+    },
+    description: {
+      es: "Sistema POS y de gestión de inventario en tiempo real para una tienda de ropa, con control de acceso por roles (socio, vendedor, administrador). Inventario sincronizado en vivo entre dispositivos mediante Supabase Realtime.",
+      en: "Real-time POS and inventory management system for a clothing store, with role-based access control (partner, seller, admin). Inventory synced live across devices via Supabase Realtime.",
+    },
+    link: "",
+    github: "",
+    image: "/projects/DropWear.webp",
+    width: 1200,
+    height: 540,
+    alt: {
+      es: "Panel ejecutivo de DropWear con métricas de ventas e inventario en tiempo real",
+      en: "DropWear executive dashboard with real-time sales and inventory metrics",
+    },
+    tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.SUPABASE, TAGS.TAILWIND],
   },
 ];
 ---
 
 <div class="flex flex-col gap-y-16">
   {
-    PROJECTS.map(({ image, width, height, alt, title, description, tags, link, github }) => (
+    PROJECTS.map(({ image, width, height, alt, title, description, tags, link, links, github }) => (
       <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
         <div class="w-full md:w-1/2">
           <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
@@ -260,7 +263,7 @@ const PROJECTS = [
             <div class="mt-2 text-gray-700 dark:text-gray-400">
               {description[lang]}
             </div>
-            <footer class="flex items-end justify-start mt-4 gap-x-4">
+            <footer class="flex flex-wrap items-end justify-start mt-4 gap-x-4 gap-y-3">
               {github && (
                 <LinkButton href={github}>
                   <GitHub class="size-6" />
@@ -273,6 +276,12 @@ const PROJECTS = [
                   {t("project.viewLive")}
                 </LinkButton>
               )}
+              {links?.map(({ label, href }) => (
+                <LinkButton href={href}>
+                  <Link class="size-4" />
+                  {label}
+                </LinkButton>
+              ))}
             </footer>
           </div>
         </div>
